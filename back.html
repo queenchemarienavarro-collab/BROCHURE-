@@ -1,0 +1,70 @@
+<html>
+<head>
+<title>Back Page</title>
+
+<style>
+body{
+font-family: Arial;
+color:pink;
+text-align:center;
+background-image:url("Screenshot_20260310-094117.jpg");
+background-size:cover;
+background-position:center;
+padding:50px;
+}
+
+.box{
+background:rgba(0,0,0,0.6);
+padding:20px;
+border-radius:10px;
+}
+</style>
+</head>
+
+<body>
+
+<div class="box">
+
+<h2>Contact Information</h2>
+
+<p>
+Boljoon Tourism Office<br>
+Municipality of Boljoon, Cebu, Philippines
+</p>
+
+<p>
+Phone: +63 912 345 6789<br>
+Email: boljoontourism@gmail.com
+</p>
+
+<h3>Visit Boljoon Today!</h3>
+
+<p>
+Come and witness the exciting Bancarera boat racing
+and experience the beauty, sportsmanship, and culture
+of Boljoon.
+</p>
+
+</div>
+
+</body>
+</html>
+
+<body>
+<script>
+// List of pages to loop
+const pages = ["title.html", "inside.html", "back.html"];
+
+// Time to show each page (in milliseconds)
+const displayTime = 5000; // 5000ms = 5 seconds
+
+// Get current page
+let currentIndex = pages.indexOf(window.location.pathname.split("/").pop());
+
+// Calculate next page
+setTimeout(() => {
+    let nextIndex = (currentIndex + 1) % pages.length;
+    window.location.href = pages[nextIndex];
+}, displayTime);
+</script>
+</body>

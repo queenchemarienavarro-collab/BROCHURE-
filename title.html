@@ -1,0 +1,63 @@
+<html>
+<head>
+<title>Boljoon Tourism Brochure</title>
+
+<style>
+body{
+font-family: Arial;
+text-align:center;
+color:pink;
+background-image:url("Boljoon_(32664554213).jpg");
+background-size:cover;
+background-position:center;
+padding:40px;
+}
+
+h1{
+font-size:50px;
+background:rgba(0,0,0,0.5);
+padding:20px;
+}
+
+h2{
+background:rgba(0,0,0,0.5);
+padding:10px;
+}
+</style>
+</head>
+
+<body>
+
+<h1>BOLJOON TOURISM</h1>
+
+<h2>Experience the Exciting Sports Tourism</h2>
+
+<h3>Featuring the Famous Bancarera Boat Racing Festival</h3>
+
+<p>
+Boljoon, Cebu is not only rich in culture and heritage,
+but also in thrilling sports tourism like the traditional
+<b>Bancarera</b> where colorful boats race along the beautiful sea.
+</p>
+
+</body>
+</html>
+
+<body>
+<script>
+// List of pages to loop
+const pages = ["title.html", "inside.html", "back.html"];
+
+// Time to show each page (in milliseconds)
+const displayTime = 5000; // 5000ms = 5 seconds
+
+// Get current page
+let currentIndex = pages.indexOf(window.location.pathname.split("/").pop());
+
+// Calculate next page
+setTimeout(() => {
+    let nextIndex = (currentIndex + 1) % pages.length;
+    window.location.href = pages[nextIndex];
+}, displayTime);
+</script>
+</body>
